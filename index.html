@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todoアプリ</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>私のTodoリスト</h1>
+
+    <div class="todo-container">
+      <form class="todo-form" id="todo-form">
+        <input
+          class="todo-input-area"
+          type="text"
+          id="todo-text"
+          placeholder="新しいTodoを入力"
+        />
+        <button type="submit" id="add-button">追加</button>
+      </form>
+
+      <div class="filter-options">
+        <input type="checkbox" id="show-completed" />完了済みだけ表示する
+      </div>
+
+      <ul id="todo-list"></ul>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
